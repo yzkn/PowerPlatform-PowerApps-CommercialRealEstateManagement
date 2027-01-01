@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{888360f3-09cb-4fe4-ac27-5ab60c97dc55}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{f5248c41-90d3-4106-89d2-a1b52a079f99}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{2d241074-73e4-445b-aecc-b0887c9e378c}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{63803648-ad5e-4feb-a110-87178e6ff411}">
+                        <labels>
+                          <label description="Issue" languagecode="1041" />
+                        </labels>
+                        <control id="ya_issue" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ya_issue" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d4a40007-6e15-4635-b8e4-48f77a663e47}" visible="false">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{fe033f18-8003-4fd3-83b3-2947948ca2bf}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Unit" languagecode="1041" />
+                        </labels>
+                        <control id="ya_unit" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_unit" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f9e88066-ae0c-48ec-a405-6db8e894e91d}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Priority" languagecode="1041" />
+                        </labels>
+                        <control id="ya_priority" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_priority" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{0a235c09-03cd-4df9-8111-ef3115af2c89}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Details" languagecode="1041" />
+                        </labels>
+                        <control id="ya_details" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_details" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8c91df04-0054-505e-bc4e-4e345d401186}" locklevel="0" colspan="1" rowspan="1"><labels><label description="Vendor" languagecode="1041" /></labels><control id="ya_vendor" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_vendor" disabled="false" /></cell>
+                    </row>
+                    <row>
+                      <cell id="{e317810e-b643-5db9-b043-371a25e66b27}" locklevel="0" colspan="1" rowspan="1"><labels><label description="DueDate" languagecode="1041" /></labels><control id="ya_duedate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_duedate" disabled="false" /></cell>
+                    </row>
+                    <row>
+                      <cell id="{b388e8a3-3b41-5056-8c5e-02763e01705a}" locklevel="0" colspan="1" rowspan="1"><labels><label description="CompletedOn" languagecode="1041" /></labels><control id="ya_completedon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_completedon" disabled="false" /></cell>
+                    </row>
+                    <row>
+                      <cell id="{07c9bd06-99d7-46f3-a500-4eee915f7d36}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Fixed" languagecode="1041" />
+                        </labels>
+                        <control id="ya_fixed" classid="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}" datafieldname="ya_fixed" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{d699906a-920d-42c4-a895-bc3837f953a8}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{534be42c-d45e-402e-ba7a-c1b65e4a25b8}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{8f55d2ac-9c2b-407e-b164-c78fb55d7bc1}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{10ab5980-7356-4c74-9aed-f328b6fd6ce1}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{be704b01-d094-4965-9709-6475572780b1}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{1a07f0d8-753b-49eb-abd3-c5c39bb22972}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{3db355c7-ee83-4da6-aa5f-caab4008519a}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{c912373d-9ca7-4b15-8d84-e1995688a813}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>
