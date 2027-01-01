@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dashboard xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <LocalizedNames>
+    <LocalizedName description="物件の状況" languagecode="1041" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description description="90 日以内に満了する契約、空室、未対応の依頼の一覧" languagecode="1041" />
+  </Descriptions>
+  <FormId>{97d6320c-4840-5b04-9d8e-57420648e238}</FormId>
+  <IsCustomizable>1</IsCustomizable>
+  <IsDefault>0</IsDefault>
+  <FormXml>
+    <forms type="dashboard">
+      <form>
+        <tabs>
+          <tab name="tab" id="{6957f38d-33dd-5db0-998f-07e865830ddd}" showlabel="false" expanded="true" verticallayout="true">
+            <labels>
+              <label description="" languagecode="1041" />
+            </labels>
+            <columns>
+              <column width="100%">
+                <sections>
+<section showlabel="false" showbar="false" columns="2" name="sec1" id="{97cf090a-3cb8-5b53-b47d-b04c4251685e}"><labels><label description="" languagecode="1041" /></labels><rows>
+<row><cell colspan="1" rowspan="12" showlabel="true" id="{1d55c925-4e05-5c13-8de8-8a353c9c45d9}" auto="false"><labels><label description="90 日以内に満了する契約" languagecode="1041" /></labels><control id="Component1" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}"><parameters><ViewId>{ebda4d9d-dca8-521d-ae2c-12224018d6cc}</ViewId><IsUserView>false</IsUserView><RelationshipName /><TargetEntityType>ya_lease</TargetEntityType><AutoExpand>Fixed</AutoExpand><EnableQuickFind>false</EnableQuickFind><EnableViewPicker>false</EnableViewPicker><EnableJumpBar>false</EnableJumpBar><ChartGridMode>Grid</ChartGridMode><EnableChartPicker>false</EnableChartPicker><RecordsPerPage>10</RecordsPerPage></parameters></control></cell>
+<cell colspan="1" rowspan="12" showlabel="true" id="{f07f48cc-bd8c-5216-897a-06a89b91884e}" auto="false"><labels><label description="空室" languagecode="1041" /></labels><control id="Component2" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}"><parameters><ViewId>{d3a913be-e4a5-563a-a7e9-f5c7a005d2da}</ViewId><IsUserView>false</IsUserView><RelationshipName /><TargetEntityType>ya_unit</TargetEntityType><AutoExpand>Fixed</AutoExpand><EnableQuickFind>false</EnableQuickFind><EnableViewPicker>false</EnableViewPicker><EnableJumpBar>false</EnableJumpBar><ChartGridMode>Grid</ChartGridMode><EnableChartPicker>false</EnableChartPicker><RecordsPerPage>10</RecordsPerPage></parameters></control></cell>
+</row>
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+</rows></section>
+<section showlabel="false" showbar="false" columns="2" name="sec2" id="{454c5e66-a15a-5aed-ba99-081f70fba745}"><labels><label description="" languagecode="1041" /></labels><rows>
+<row><cell colspan="1" rowspan="12" showlabel="true" id="{66d1593e-0fa6-5a44-a544-74228fc33f3f}" auto="false"><labels><label description="未対応の依頼" languagecode="1041" /></labels><control id="Component3" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}"><parameters><ViewId>{c8065d49-cc7f-5b35-9405-a04aad77be80}</ViewId><IsUserView>false</IsUserView><RelationshipName /><TargetEntityType>ya_servicerequest</TargetEntityType><AutoExpand>Fixed</AutoExpand><EnableQuickFind>false</EnableQuickFind><EnableViewPicker>false</EnableViewPicker><EnableJumpBar>false</EnableJumpBar><ChartGridMode>Grid</ChartGridMode><EnableChartPicker>false</EnableChartPicker><RecordsPerPage>10</RecordsPerPage></parameters></control></cell>
+<cell colspan="1" rowspan="12" showlabel="true" id="{25354352-f3bb-54f2-a140-38c83265b6e7}" auto="false"><labels><label description="業者別の未対応の依頼の件数" languagecode="1041" /></labels><control id="Component4" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}"><parameters><ViewId>{c8065d49-cc7f-5b35-9405-a04aad77be80}</ViewId><IsUserView>false</IsUserView><RelationshipName /><TargetEntityType>ya_servicerequest</TargetEntityType><AutoExpand>Fixed</AutoExpand><EnableQuickFind>false</EnableQuickFind><EnableViewPicker>false</EnableViewPicker><EnableJumpBar>false</EnableJumpBar><ChartGridMode>Chart</ChartGridMode><VisualizationId>{abb10dac-d8f7-5719-ae62-f9c9d82c0449}</VisualizationId><IsUserChart>false</IsUserChart><EnableChartPicker>false</EnableChartPicker><RecordsPerPage>10</RecordsPerPage></parameters></control></cell>
+</row>
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+<row />
+</rows></section>
+</sections>
+              </column>
+            </columns>
+          </tab>
+        </tabs>
+      </form>
+    </forms>
+  </FormXml>
+  <IntroducedVersion>1.1.0.0</IntroducedVersion>
+  <IsTabletEnabled>0</IsTabletEnabled>
+</Dashboard>

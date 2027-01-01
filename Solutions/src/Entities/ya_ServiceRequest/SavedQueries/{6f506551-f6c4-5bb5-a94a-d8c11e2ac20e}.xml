@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{6f506551-f6c4-5bb5-a94a-d8c11e2ac20e}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="ya_issue" select="1" icon="1" preview="1"><row name="result" id="ya_servicerequestid">
+      <cell name="ya_issue" width="220" /><cell name="ya_priority" width="90" /><cell name="ya_duedate" width="100" /><cell name="ya_unit" width="110" /><cell name="ya_vendor" width="150" /><cell name="ya_fixed" width="80" /><cell name="ya_completedon" width="120" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical"><entity name="ya_servicerequest">
+      <attribute name="ya_servicerequestid" /><attribute name="ya_issue" /><attribute name="ya_priority" /><attribute name="ya_duedate" /><attribute name="ya_unit" /><attribute name="ya_vendor" /><attribute name="ya_fixed" /><attribute name="ya_completedon" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /></filter>
+      <order attribute="createdon" descending="true" />
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="依頼の履歴" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>
